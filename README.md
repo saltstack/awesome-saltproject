@@ -145,6 +145,8 @@ Built on python, **Salt** uses simple and human-readable YAML combined with even
 - [Alcali](https://alcali.dev/) - A web based tool for monitoring and administrating Saltstack Salt.
 - [ISalt](https://github.com/mirceaulinic/isalt) - IPython-based command shell for interactive Salt programming.
 - [salt-exporter](https://github.com/kpetremann/salt-exporter) - Salt Prometheus exporter working out of the box without any configuration on Salt side, comes with an event watcher TUI.
+- [salt-bundle](https://github.com/SomeBlackMagic/salt-bundle) - Package manager for Salt formulas, similar to pip, npm, or Helm
+- [SaltStack Idea Plugin](https://plugins.jetbrains.com/plugin/30291-saltstack) - Full-featured IDE support for SaltStack .sls formula files — the YAML + Jinja2 hybrid format used for Salt
 
 ## Presentations
 
