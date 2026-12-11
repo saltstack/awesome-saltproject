@@ -145,6 +145,7 @@ Built on python, **Salt** uses simple and human-readable YAML combined with even
 - [Alcali](https://alcali.dev/) - A web based tool for monitoring and administrating Saltstack Salt.
 - [ISalt](https://github.com/mirceaulinic/isalt) - IPython-based command shell for interactive Salt programming.
 - [salt-exporter](https://github.com/kpetremann/salt-exporter) - Salt Prometheus exporter working out of the box without any configuration on Salt side, comes with an event watcher TUI.
+- [docker-salt-master](https://github.com/cdalvaro/docker-salt-master) - Dockerized Salt master for amd64 and arm64 with optional salt-api, GitFS via pygit2, and images tracking every Salt LTS and STS release.
 
 ## Presentations
 
