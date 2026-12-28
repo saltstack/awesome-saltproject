@@ -146,6 +146,7 @@ Built on python, **Salt** uses simple and human-readable YAML combined with even
 - [ISalt](https://github.com/mirceaulinic/isalt) - IPython-based command shell for interactive Salt programming.
 - [salt-exporter](https://github.com/kpetremann/salt-exporter) - Salt Prometheus exporter working out of the box without any configuration on Salt side, comes with an event watcher TUI.
 
+- [EnderFleet](https://github.com/WolfFlightTZW/EnderFleet) - An open-source, self-hosted web console for Salt and Salt-SSH inventory, connectivity checks, grain targeting, and reviewed state application (public alpha).
 ## Presentations
 
 - [Getting Started with SaltStack](https://speakerdeck.com/pycon2014/getting-started-with-saltstack-by-peter-baumgartner) - By Peter Baumgartner.
